@@ -9,7 +9,6 @@ var configuration = new ConfigurationBuilder()
     .AddUserSecrets<Program>()
     .Build();
 
-// Retrieve OpenAI settings using GetRequiredSection
 var openAiConfig = configuration.GetRequiredSection("OpenAI");
 var modelId = openAiConfig["ModelId"];
 var apiKey = openAiConfig["ApiKey"];

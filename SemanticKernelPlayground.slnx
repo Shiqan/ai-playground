@@ -9,5 +9,6 @@
   </Folder>
   <Folder Name="/samples/">
     <Project Path="samples/GettingStarted/GettingStarted.csproj" />
+    <Project Path="samples/Ollama/Ollama.csproj" Id="56ed312d-e64d-4747-9708-2d20d6676435" />
   </Folder>
 </Solution>

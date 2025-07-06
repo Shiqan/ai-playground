@@ -8,6 +8,7 @@
     <File Path="Directory.Packages.props" />
   </Folder>
   <Folder Name="/samples/">
+    <Project Path="samples/ChatClient/ChatClient.csproj" Id="0d02fe9d-41f4-43b9-89fd-8ed48c1944c0" />
     <Project Path="samples/GettingStarted/GettingStarted.csproj" />
     <Project Path="samples/Ollama/Ollama.csproj" Id="56ed312d-e64d-4747-9708-2d20d6676435" />
   </Folder>

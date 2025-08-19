@@ -1,4 +1,7 @@
-# AI Playground
+# AI Playground ✨
+
+A personal sandbox for experimenting with AI capabilities in C# using `Microsoft.Extensions.AI` and Semantic Kernel.
+Because sometimes the best way to learn is to play.
 
 ## What is Microsoft.Extensions.AI
 

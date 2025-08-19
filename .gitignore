@@ -398,3 +398,9 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+
+# Qdrant storage files
+qdrant_storage/
+
+.venv/

@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/samples/embeddings/">
+    <Project Path="samples/RAGClient/RAGClient.csproj" Id="9d0f03a2-46d0-4287-bc41-7f3046b4cef6" />
+    <Project Path="samples/Vector/Ingestor.csproj" Id="57334261-a87d-494d-b284-534e872b28ec" />
+  </Folder>
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
     <File Path=".gitignore" />
